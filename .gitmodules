@@ -1,0 +1,3 @@
+[submodule "external/RoboticsCore"]
+	path = external/RoboticsCore
+	url = git@github.com:Skarem/RoboticsCore.git
